@@ -1,0 +1,11 @@
+services:
+  ubuntu:
+    image: ubuntu
+    container_name: ubuntu_container
+    command: sleep infinity
+
+  nginx:
+    image: nginx
+    container_name: nginx_container
+    ports:
+      - "8080:80"
